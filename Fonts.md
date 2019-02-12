@@ -1,2 +1,2 @@
-Roboto Mono for Powerline font for terminals.  
-Roboto Mono Nerd Font for getting the icons in the i3bar to work.
+[Roboto Mono for Powerline](https://aur.archlinux.org/packages/ttf-roboto-mono-powerline-git/) font for terminals.  
+[Roboto Mono Nerd font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/RobotoMono) for getting the icons in the i3bar to work. Just one of them suffices.
